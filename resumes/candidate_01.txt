@@ -1,0 +1,20 @@
+Name: Candidate 01
+
+Professional Summary:
+Aspiring Data Scientist with knowledge of
+Python programming and Machine Learning.
+
+Technical Skills:
+Python, SQL, Machine Learning, Pandas,
+NumPy, Scikit-learn, Data Analysis,
+Statistics, Data Visualization.
+
+Projects:
+1. Sales Prediction using Machine Learning.
+2. Customer Data Analysis using Python.
+
+Education:
+B.Tech Artificial Intelligence and Data Science.
+
+Experience:
+Fresher

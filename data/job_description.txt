@@ -1,0 +1,13 @@
+Job Role: Data Scientist
+
+Required Skills:
+Python, SQL, Machine Learning, Deep Learning,
+Data Analysis, Pandas, NumPy, Scikit-learn,
+Statistics, Data Visualization.
+
+Job Description:
+We are looking for a Data Scientist with knowledge
+of Python programming, SQL, Machine Learning,
+data analysis, statistical methods and data visualization.
+The candidate should be able to clean data, build
+machine learning models and analyze datasets.

@@ -1,0 +1,19 @@
+Name: Candidate 03
+
+Professional Summary:
+Data Analyst interested in data processing,
+statistical analysis and reporting.
+
+Technical Skills:
+Python, SQL, Excel, Pandas, NumPy,
+Data Analysis, Statistics.
+
+Projects:
+1. Data Visualization Dashboard.
+2. Customer Data Analysis.
+
+Education:
+B.Sc. Mathematics.
+
+Experience:
+Fresher

@@ -1,0 +1,19 @@
+Name: Candidate 02
+
+Professional Summary:
+Software Developer with experience in web development
+and database management.
+
+Technical Skills:
+Java, HTML, CSS, JavaScript, SQL, Database Management,
+Communication, Problem Solving.
+
+Projects:
+1. E-commerce Website Development.
+2. Student Management System.
+
+Education:
+B.E. Computer Science.
+
+Experience:
+1 Year
