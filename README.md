@@ -1,33 +1,34 @@
-# Resume Screening & Candidate Ranking System
+# Resume Screening and Candidate Ranking System
 
-## Future Interns – Machine Learning Internship (Task 3)
+## Project Overview
+This project is an ML-based Resume Screening System that automatically analyzes resumes, extracts candidate skills, matches them with job requirements, ranks candidates based on role fit, and identifies missing skills.
 
-### Project Overview
-This project develops an automated resume screening system that analyzes candidate resumes and ranks them based on their relevance to a Data Scientist job description.
+## Features
+- Resume text extraction from TXT, PDF, and DOCX files.
+- Text cleaning and tokenization using NLTK.
+- Automatic skill extraction.
+- Skill matching with job descriptions.
+- Candidate scoring and ranking.
+- Skill gap identification.
+- Candidate ranking visualization.
+- Final screening report exported as CSV.
 
-### Features
-- Resume text cleaning and preprocessing.
-- Technical skill extraction.
-- Job description and resume skill matching.
-- Candidate match score calculation.
-- Candidate ranking.
-- Missing skill identification.
-- Final screening report generation.
-- CSV export of screening results.
-
-### Technologies Used
+## Technologies Used
 - Python
+- NLTK
 - Pandas
 - NumPy
-- Matplotlib
 - Scikit-learn
-- NLP
-- TF-IDF and Cosine Similarity
+- TF-IDF Vectorizer
+- Cosine Similarity
+- Matplotlib
 - Jupyter Notebook
+- PyPDF
+- Python-docx
 
-### Project Structure
+## Project Structure
 ```text
-Future_Interns_Task3/
+FUTURE_ML_03/
 │
 ├── data/
 │   └── job_description.txt
@@ -35,33 +36,36 @@ Future_Interns_Task3/
 ├── resumes/
 │   ├── candidate_01.txt
 │   ├── candidate_02.txt
-│   └── candidate_03.txt
+│   ├── candidate_03.txt
+│   ├── test_resume.docx
+│   └── test_resume.pdf
 │
 ├── Resume_Screening_System.ipynb
 ├── resume_screening_results.csv
 └── README.md
 ```
 
-### How to Run
-1. Clone or download this repository.
-2. Install the required Python libraries.
-3. Open `Resume_Screening_System.ipynb` in Jupyter Notebook.
-4. Run all notebook cells.
-5. View the candidate ranking and skill gap report.
+## How It Works
+1. Load the job description and candidate resumes.
+2. Extract text from supported resume formats.
+3. Clean and tokenize resume text.
+4. Extract candidate skills.
+5. Match candidate skills with job requirements.
+6. Calculate candidate match scores.
+7. Rank candidates based on role fit.
+8. Identify missing skills and generate the final report.
 
-### Output
-The system generates a ranked candidate report containing:
-- Candidate rank
-- Match score
-- Matched skills
-- Missing skills
+## Output
+The system generates:
+- Ranked candidate list.
+- Candidate match scores.
+- Matched skills.
+- Missing skills.
+- Final CSV screening report.
 
-The screening results are also saved as a CSV file.
+## Note
+This project uses a content-based ranking approach combining skill matching and TF-IDF cosine similarity. It is a demonstration using sample resumes.
 
-### Note
-The project currently uses synthetic sample resumes for demonstration. Candidate ranking is based on job-related skills and TF-IDF similarity, not on protected personal characteristics. The scores are screening indicators, not final hiring decisions.
-
-### Internship
-**Organization:** Future Interns  
-**Program:** Machine Learning Internship  
-**Task:** Task 3 – Resume Screening System
+## Internship
+Future Interns – Machine Learning Internship  
+Task 3: Resume Screening and Candidate Ranking System

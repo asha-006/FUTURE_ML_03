@@ -1,4 +1,4 @@
-Rank,Candidate,Matched_Skills,Missing_Skills
-1,candidate_01,"['python', 'sql', 'machine learning', 'data analysis', 'pandas', 'numpy', 'scikit learn', 'statistics', 'data visualization']",['deep learning']
-2,candidate_03,"['python', 'sql', 'data analysis', 'pandas', 'numpy', 'statistics', 'data visualization']","['machine learning', 'deep learning', 'scikit learn']"
-3,candidate_02,['sql'],"['python', 'machine learning', 'deep learning', 'data analysis', 'pandas', 'numpy', 'scikit learn', 'statistics', 'data visualization']"
+Rank,Candidate,Match_Score,Matched_Skills,Missing_Skills
+1,candidate_01,78.92,"['python', 'sql', 'machine learning', 'data analysis', 'pandas', 'numpy', 'scikit learn', 'statistics', 'data visualization']",['deep learning']
+2,candidate_03,57.67,"['python', 'sql', 'data analysis', 'pandas', 'numpy', 'statistics', 'data visualization']","['machine learning', 'deep learning', 'scikit learn']"
+3,candidate_02,7.61,['sql'],"['python', 'machine learning', 'deep learning', 'data analysis', 'pandas', 'numpy', 'scikit learn', 'statistics', 'data visualization']"
